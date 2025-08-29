@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IndieVerse</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header class="p-5">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="https://cdn-icons-png.flaticon.com/512/6497/6497031.png" class="nav-img" alt="Logo IndieVerse" width="80">
+      <ul class="nav mt-5">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold">A+</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold">A-</button>
+          <button id="alterna-contraste" class="btn btn-primary fw-bold"><i class="bi bi-shadows"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Seção Inicial -->
+  <main class="container my-5">
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex justify-content-between align-items-center">
+        <div class="esquerda-conteudo">
+          <h1 class="display-4 text-white fw-bold">Bem-vindo ao <span class="text-warning">IndieVerse</span></h1>
+          <p class="lead text-light">O universo dos jogos independentes em um só lugar!</p>
+          <a href="#sobre" class="btn btn-primary btn-lg botao-inicio fw-semibold">Explorar</a>
+        </div>
+        <img src="https://cdna.artstation.com/p/assets/images/images/042/534/698/large/mariia-vorobets-8bit.jpg?1634738590" 
+             alt="Arte pixel de jogo indie" class="img-fluid img-inicio rounded-4" width="500">
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="my-5 pt-6 secao-sobre" tabindex="0">
+      <div class="container d-flex align-items-center">
+        <div class="col-4 d-flex justify-content-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/3106/3106921.png" class="rounded-pill bg-dark p-3" width="200" alt="Controle de videogame pixel art">
+        </div>
+        <div class="col-7">
+          <h2>O que é o IndieVerse?</h2>
+          <p class="p-2">
+            O IndieVerse é um espaço dedicado à comunidade gamer apaixonada por jogos independentes.
+            Aqui você encontra notícias, análises, galerias e muito conteúdo sobre os melhores jogos criados por pequenos estúdios e desenvolvedores solo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+      <h2 class="text-center pt-5">Galeria de Jogos</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-md-center">
+          <div class="col-md-4">
+            <img src="https://img.itch.zone/aW1hZ2UvMjU5NzcyLzEyMzc1MzMucG5n/original/C%2BLMPz.png" 
+                 class="img-fluid rounded-5" alt="Cena de jogo indie pixel art">
+          </div>
+          <div class="col-md-4">
+            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1057090/ss_c2076a10e31dbea50eade02da7a8df1bce6b82e7.1920x1080.jpg" 
+                 class="img-fluid rounded-5" alt="Arte de plataforma indie">
+          </div>
+        </div>
+        <div class="row mt-4 justify-content-md-center">
+          <div class="col-md-4">
+            <img src="https://i.redd.it/t9v9ey4s9je71.png" 
+                 class="img-fluid rounded-5" alt="Cena de exploração em jogo indie">
+          </div>
+          <div class="col-md-4">
+            <img src="https://cdn2.unrealengine.com/egs-hollowknight-teamcherry-s2-1200x1600-6815ef57c9fb.jpg" 
+                 class="img-fluid rounded-5" alt="RPG indie Hollow Knight">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-center p-3 fst-italic">
+    <p>Acesse nossas redes:</p>
+    <i class="bi bi-whatsapp"></i>
+    <i class="bi bi-instagram"></i>
+    <i class="bi bi-tiktok"></i>
+    <p class="mt-3">IndieVerse © 2025 - Projeto fictício para jogos indies.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
